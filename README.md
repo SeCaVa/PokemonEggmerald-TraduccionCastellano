@@ -13,7 +13,7 @@ muestran el tipo del Pokémon que nacerá de ellos.
 
 1. Consigue tu propia copia de **Pokémon Emerald (USA, Europe)** (CRC32 `1F1C08FB`). Aquí no se distribuyen ROMs.
 2. Descarga el parche `.bps` de la [última versión](../../releases/latest).
-3. Aplica el parche **directamente sobre la Emerald** con [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/).
+3. Aplica el parche **directamente sobre la Emerald** con el [parcheador web](https://secava.github.io/secava-parcheador/).
    No hace falta tener antes el hack en inglés: el parche ya lo lleva todo.
 4. La ROM resultante debe dar CRC32 `3428DF55`.
 
