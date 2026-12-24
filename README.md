@@ -7,7 +7,7 @@ muestran el tipo del Pokémon que nacerá de ellos.
 > El juego es obra de su autor. Este parche traduce los textos y los gráficos con texto, y lleva unos pocos cambios de
 > juego que se explican más abajo. Si te gusta, apoya al autor original.
 
-**Versión actual: v0.1**.
+**Versión actual: v0.2**.
 
 ## Cómo jugar
 
@@ -15,7 +15,7 @@ muestran el tipo del Pokémon que nacerá de ellos.
 2. Descarga el parche `.bps` de la [última versión](../../releases/latest).
 3. Aplica el parche **directamente sobre la Emerald** con [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/).
    No hace falta tener antes el hack en inglés: el parche ya lo lleva todo.
-4. La ROM resultante debe dar CRC32 `9A9E0881`.
+4. La ROM resultante debe dar CRC32 `3428DF55`.
 
 ## Qué está traducido
 
