@@ -7,7 +7,7 @@ muestran el tipo del Pokémon que nacerá de ellos.
 > El juego es obra de su autor. Este parche traduce los textos y los gráficos con texto, y lleva unos pocos cambios de
 > juego que se explican más abajo. Si te gusta, apoya al autor original.
 
-**Versión actual: v0.2**.
+**Versión actual: v0.3**.
 
 ## Cómo jugar
 
@@ -15,7 +15,7 @@ muestran el tipo del Pokémon que nacerá de ellos.
 2. Descarga el parche `.bps` de la [última versión](../../releases/latest).
 3. Aplica el parche **directamente sobre la Emerald** con el [parcheador web](https://secava.github.io/secava-parcheador/).
    No hace falta tener antes el hack en inglés: el parche ya lo lleva todo.
-4. La ROM resultante debe dar CRC32 `3428DF55`.
+4. La ROM resultante debe dar CRC32 `62284B45`.
 
 ## Qué está traducido
 
@@ -29,6 +29,7 @@ muestran el tipo del Pokémon que nacerá de ellos.
   experiencia a todo el equipo. El Sr. Peñas ya no lo entrega.
 - La Pokédex que recibes ya es la Nacional.
 - El Pokémon de un huevo no se apunta en la Pokédex al conseguir el huevo, sino cuando se abre.
+- En la Pirámide Batalla, los Pokémon salvajes salen siempre de la lista de cada ronda (corregido un fallo del original).
 
 Si encuentras un fallo, abre una *issue* con una captura y dónde ocurre.
 
